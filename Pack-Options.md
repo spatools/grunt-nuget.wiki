@@ -17,7 +17,7 @@ grunt.initConfig({
 });
 ```
 
-You can find more options on [this page](http://docs.nuget.org/docs/reference/command-line-reference#Pack_Command)
+You can find more options on [this page](http://docs.nuget.org/docs/reference/command-line-reference#Pack_Command).
 
 ### src
  **type:** string, array |
