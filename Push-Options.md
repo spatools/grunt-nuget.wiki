@@ -31,14 +31,6 @@ Accept globbing patterns
 
 ## Additionnal Options
 
-### options.outputDirectory
- **type:** string |
- **optional** |
- **default:** _dest_
-
-Specify output directory to create packages in.
-Optional since it can be specified by using _dest_ argument.
-
 ### options.source
  **type:** string |
  **optional** |
