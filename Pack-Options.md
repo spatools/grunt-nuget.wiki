@@ -1,5 +1,3 @@
-# NuGet Pack Task Options
-
 The NuGet Pack task allow creating NuGet Package from NuGet specification file, and allow live customization of nuspec file.
 
 ### Example
